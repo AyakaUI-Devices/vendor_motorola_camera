@@ -54,7 +54,7 @@ Create a manifest file at `.repo/local_manifests/motocam.xml` in your Android bu
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
     <project path="vendor/motorola/camera"
-             name="project-moon-gazer/vendor_motorola_camera"
+             name="AyakaUI-Devices/vendor_motorola_camera"
              remote="github"
              revision="main"
              clone-depth="1" />
@@ -73,7 +73,7 @@ git -C vendor/motorola/camera lfs pull
 Clone directly into `vendor/motorola/camera`:
 
 ```bash
-git clone git@github.com:project-moon-gazer/vendor_motorola_camera.git vendor/motorola/camera --depth=1
+git clone https://github.com/AyakaUI-Devices/vendor_motorola_camera.git vendor/motorola/camera --depth=1
 cd vendor/motorola/camera
 git lfs pull
 cd ../../..
